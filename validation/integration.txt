@@ -1,0 +1,5 @@
+PASS parameters, Q61 roots and 1024-point FFT round trip
+PASS exact NTRU basis equation
+PASS ref: 3 valid signatures, 24 invalid cases rejected
+PASS v4: 3 valid signatures, 24 invalid cases rejected
+PASS v5: 3 valid signatures, 24 invalid cases rejected

@@ -1,0 +1,13 @@
+1/1: all-three verified 1/1, exact signatures 0/1
+
+Hardware/OS: Linux-6.18.64-x86_64-with-glibc2.41 / 
+Python: 3.12.16
+All three verified: 1 / 1
+All three byte-identical: 0 / 1
+
+Mean times (ms):
+Implementation           Keygen           Sign         Verify        Valid
+ref                  13035.9482       123.1378        26.7754     1/1
+v4                   12072.9958      1248.7772        16.4351     1/1
+v5                   12388.1651       661.1070        10.5498     1/1
+Results: validation/three

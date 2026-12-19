@@ -1,0 +1,2 @@
+PASS 65537 reduced exponent inputs per backend including x=0
+PASS 28672 paired scalar samples and random-stream states at 7 centers

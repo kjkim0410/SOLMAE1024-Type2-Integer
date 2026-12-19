@@ -1,0 +1,5 @@
+﻿implementation,trials,trial,sign_ms,verified,signature_bytes,random_bytes,error,paired_signature_and_rng_equal
+v4,2,1,1954.9174,True,1375,69238,,True
+v5,2,1,737.104,True,1375,69238,,True
+v5,2,2,742.7227,True,1375,69876,,True
+v4,2,2,1959.0517,True,1375,69876,,True

@@ -1,0 +1,47 @@
+{
+  "python": "3.10.4 (tags/v3.10.4:9d38120, Mar 23 2022, 23:13:41) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "Intel64 Family 6 Model 158 Stepping 13, GenuineIntel",
+  "trials": [
+    2
+  ],
+  "warmup": 1,
+  "message_bytes": 512,
+  "seed": "SOLMAE-v5-campaign-2026",
+  "keygen_ms": 13421.986800036393,
+  "derive_ms": {
+    "v4": 845.9263000404462,
+    "v5": 265.83449996542186
+  },
+  "numerical_keys_equal": true,
+  "source_sha256": {
+    "solmae-fxp-integer\\fft_fxp.py": "569e5e0f71e25725339fdb9fce5e623e593811c2cc3db738dc7607b14d6080e0",
+    "solmae-fxp-integer\\fxp.py": "f84a8c36937119f1a4562c3af64fbdf0ac1078722947b8d456ed498298d67dc3",
+    "solmae-fxp-integer\\fxp_complex.py": "546da276cd41a15c3513ec8f0bd6b8b6a161eb2890651aff359d86bcc688267c",
+    "solmae-fxp-integer\\fxp_formats.py": "ec1d6f1cf78700fdafde429767c55d4aea567fa133fa97e56fb1b2e48c639aa6",
+    "solmae-fxp-integer\\fxp_math.py": "18ce4a18960d532151586785d2ac6d9ea098f05fcc09912a5524eb54e38b2792",
+    "solmae-fxp-integer\\h_sampler_fxp.py": "e5d255912aab40786f93d6bf1f54fa526abc1d0b19a734227afd1bf512c77c54",
+    "solmae-fxp-integer\\N_sampler_fxp.py": "cc8e31aff155b5c20b19fd3a06589a279536317399edd045e2dab8e532675bcc",
+    "solmae-fxp-integer\\PeikertSampler_fxp.py": "785efa15ed056ad5b19bb16405b7220e4df9595cce8ef862b5ea26c5fcbb2ee3",
+    "solmae-fxp-integer\\s_keygen_fxp.py": "bfdb8fffd309fc5c680cac4fbe8baf274124b482523b130f0a024ee8c0be1bc9",
+    "solmae-fxp-integer\\solmae_fxp.py": "5aa5b73552cd3d687803377a74a7abb5063b4353c7e7a2c49e83fa51f855cff4",
+    "solmae-fxp-integer\\test_fxp_core.py": "871fd1141ca8c2fee9dcd27fc19713d8a379fd932c2460756756fcb04078db49",
+    "solmae-fxp-integer\\test_fxp_solmae1024.py": "384e37e4c473418e78f9112e129ae6bc6b96b5d2dd1fbbe188d92bcb6af687c0",
+    "solmae-full-integer\\eta_constants.py": "0ec04afdccbbc979b3222b5f1fc9f3fc2877a6533bc0038761f4646f5669e9fd",
+    "solmae-full-integer\\fft_fxp_strict.py": "29cb4ac99b7930affefa0ad6600d78d8578b4a5217ddd8939a34d9a3c7a67e83",
+    "solmae-full-integer\\fft_roots_fxp_constants.py": "ceecad446cfa7c14bda5f6bd65cbdb917aff1fbd13483cfdc060608f494cfad2",
+    "solmae-full-integer\\fxp.py": "323c417a3d6fa28f3e1cb75c097ee9c2b572fba26fd70c969bee43daea318073",
+    "solmae-full-integer\\fxp_complex.py": "56de2bd7c3d33482b78f813ac1b6569913ab87475f26cd48eb62a291920c1d24",
+    "solmae-full-integer\\fxp_formats.py": "ec1d6f1cf78700fdafde429767c55d4aea567fa133fa97e56fb1b2e48c639aa6",
+    "solmae-full-integer\\fxp_math_strict.py": "dedfa7bfc52bc5751a5e608ac1b1f81dd12897489d6eba19ca809e726c3c96c0",
+    "solmae-full-integer\\h_sampler_fxp_strict.py": "0e38ff18a24d104403cd742450415b79cf68596e1b09138a0ed9457ba83f2873",
+    "solmae-full-integer\\N_sampler_fxp_strict.py": "a4e65c26653c667d7b01ccf7f32743798087a926323710839059d446be1d91fc",
+    "solmae-full-integer\\PeikertSampler_fxp_strict.py": "69fac505722a9436deb9378906ab513cdd54cb643bafd76b17b93802f7c81b4e",
+    "solmae-full-integer\\s_keygen_fxp_strict.py": "bdc6a5d3df31c858cb4b4da32b80eb242ee7680c790836b9823340f1b309a0df",
+    "solmae-full-integer\\samplerz_fxp_strict.py": "43e417d9e59b0d52f07911fe4c8be71bd2f2862af4a022012c30a12503f49d3f",
+    "solmae-full-integer\\solmae_fxp_strict.py": "849163bbf5cb297b08a963317d49601551c33788aee5d22bea1ede3d89352e41",
+    "solmae-full-integer\\test_fxp_strict_solmae1024.py": "9cb046ccd67204f1a1c6c0fc471f0c7b264974d7849d05c150f5a6433cd7429a"
+  },
+  "basis_sha256": "08686f8244ddf0f4560731dc16282852d7305f767dc72b59545c61544563713b",
+  "note": "Single shared key; deterministic test randomness; sign timing excludes verification. Keygen uses OS randomness."
+}

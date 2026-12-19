@@ -1,0 +1,3 @@
+﻿Implementation,Trials,Verified,Mean sign time (ms),Median sign time (ms),Std sign time (ms),Timed completed signatures,Failures,Paired exact matches,v4/v5 speedup
+Strict Type-2 FxP v4,2,2,1956.9845500000001,1956.9845500000001,2.9233915654595,2,0,2,2.64488341776777
+Strict Type-2 FxP v5,2,2,739.91335,739.91335,3.9730208714528477,2,0,2,2.64488341776777
